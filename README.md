@@ -27,10 +27,10 @@
 | Project | Domain | Tech Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | [**COGNIFORGE: Multi-Agent Robot Programming in VR**](https://github.com/shraddhavayachal/BE_Project_2026_2027_COGNIFORGE) | Robotics / VR | `WebXR` `Babylon.js` `Robotics` | Browser-based 3D VR platform for intuitive multi-agent cognitive robot programming *(Final Year Project)* |
-| **IRCTC Train Delay Prediction** | Machine Learning | `Python` `Scikit-Learn` `ML` | Supervised ML pipeline forecasting railway delays from historical schedule and route data |
-| **Automatic Bottle Filling & Inspection System** | Industrial Automation | `PLC` `Ladder Logic` `Machine Vision` | Automated conveyor bottling pipeline with sensor actuation and real-time vision quality inspection |
-| **Automatic Water Tank Level Control** | PLC Control | `PLC` `Level Sensors` `Interlocking` | Closed-loop automated pump control preventing overflow and dry-run faults |
-| **SVM-Based Agricultural Classifier** | AI / Data Science | `Python` `SVM` `Image Processing` | Support Vector Machine model for automated agricultural pattern recognition |
+| [**IRCTC Train Delay Prediction**](https://github.com/shraddhavayachal/irctc-train-delay-prediction) | Machine Learning | `Python` `Scikit-Learn` `ML` | Supervised ML pipeline forecasting railway delays from historical schedule and route data |
+| [**Automatic Bottle Filling & Inspection System**](https://github.com/shraddhavayachal/plc-bottle-filling-machine-vision) | Industrial Automation | `PLC` `Ladder Logic` `Machine Vision` | Automated conveyor bottling pipeline with sensor actuation and real-time vision quality inspection |
+| [**Automatic Water Tank Level Control**](https://github.com/shraddhavayachal/plc-water-tank-level-control) | PLC Control | `PLC` `Level Sensors` `Interlocking` | Closed-loop automated pump control preventing overflow and dry-run faults |
+| [**SVM-Based Agricultural Classifier**](https://github.com/shraddhavayachal/svm-agriculture-classifier) | AI / Data Science | `Python` `SVM` `Image Processing` | Support Vector Machine model for automated agricultural pattern recognition |
 
 ---
 
@@ -40,7 +40,7 @@
 <p>
   <img src="https://img.shields.io/badge/PLC_&_Ladder_Logic-1B365D?style=flat-square" alt="PLC & Ladder Logic" />
   <img src="https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS" />
-  <img src="https://img.shields.io/badge/WebXR-4B32C3?style=flat-square" alt="WebXR" />
+  <img src="https://img.shields.io/badge/WebXR-4B32C3?style=flat-square&logoColor=white" alt="WebXR" />
   <img src="https://img.shields.io/badge/Babylon.js-BB464B?style=flat-square&logo=babylondotjs&logoColor=white" alt="Babylon.js" />
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" alt="MATLAB" />
   <img src="https://img.shields.io/badge/Fusion_360-FF6F00?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />

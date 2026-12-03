@@ -26,7 +26,7 @@
 
 | Project | Domain | Tech Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **COGNIFORGE: Multi-Agent Robot Programming in VR** | Robotics / VR | `WebXR` `Babylon.js` `Robotics` | Browser-based 3D VR platform for intuitive multi-agent cognitive robot programming *(Final Year Project)* |
+| [**COGNIFORGE: Multi-Agent Robot Programming in VR**](https://github.com/shraddhavayachal/BE_Project_2026_2027_COGNIFORGE) | Robotics / VR | `WebXR` `Babylon.js` `Robotics` | Browser-based 3D VR platform for intuitive multi-agent cognitive robot programming *(Final Year Project)* |
 | **IRCTC Train Delay Prediction** | Machine Learning | `Python` `Scikit-Learn` `ML` | Supervised ML pipeline forecasting railway delays from historical schedule and route data |
 | **Automatic Bottle Filling & Inspection System** | Industrial Automation | `PLC` `Ladder Logic` `Machine Vision` | Automated conveyor bottling pipeline with sensor actuation and real-time vision quality inspection |
 | **Automatic Water Tank Level Control** | PLC Control | `PLC` `Level Sensors` `Interlocking` | Closed-loop automated pump control preventing overflow and dry-run faults |
